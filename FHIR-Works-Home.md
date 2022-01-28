@@ -2,7 +2,7 @@
 
 ## What is FHIR Works?
 FHIR Works is a software package that provides users with serverless FHIR APIs using serverless technology on AWS. FHIR Works is not a standalone software or archive. It rather is a set of sources that allow users to slice and dice the package and re-use the FHIR functionality most suitable for their own software projects. 
-It does, though, come with integration into DynamoDB, Cognito, S3, Elasticsearch and allwos to install a full working stack of all these services to start storing and retrieveing data through FHIR interfaces. This allows for a maximum in flexibility when re-using parts of the package.
+It does, though, come with integration into DynamoDB, Cognito, S3, OpenSearch and allows to install a full working stack of all these services to start storing and retrieving data through FHIR interfaces. This allows for a maximum in flexibility when re-using parts of the package.
 
 ## Who is it for?
 If you are a developer who is desperately looking for code that adds serverless FHIR APIs to your code, then this is for you. Target audience are software developers, healthcare software vendors or AWS healthcare customers or partners who need to enhance their own software by a FHIR API interface stack and be able to slice and dice it.
